@@ -1,0 +1,4 @@
+SHELL=/bin/sh
+PATH=/home/student/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+
+* * * * * root /usr/local/bin/backup >> /var/log/backup.log 2>&1

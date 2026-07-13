@@ -1,0 +1,6 @@
+services:
+  linux-pe-lab:
+    build: .
+    container_name: linux-pe-lab
+    stdin_open: true
+    tty: true
